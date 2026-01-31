@@ -1,0 +1,3 @@
+[submodule "thirdparty/wayland-protocols"]
+	path = thirdparty/wayland-protocols
+	url = https://gitlab.freedesktop.org/wayland/wayland-protocols.git

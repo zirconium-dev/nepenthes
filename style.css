@@ -1,0 +1,65 @@
+#nepenthes {
+	background: @theme_base_color;
+	border-top: 1px solid @borders;
+	transition: all 3s linear;
+}
+
+#nepenthes label {
+	background: mix(mix(@theme_base_color, CurrentColor, 0.15), blue, 0.005);
+	border-top: 1px solid rgba(255, 255, 255, 0.05);
+	border-radius: 6px;
+	margin: 7px 3px 7px 3px;
+	box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.1);
+	font-size: 18px;
+	transition: background-color 0.1s ease-out;
+}
+
+/* Custom  colors */
+#nepenthes .full .key-Esc label,
+#nepenthes .full .key-Tab label,
+#nepenthes .full .key-Caps label,
+#nepenthes .key-Shift label,
+#nepenthes .full .key-Ctrl label,
+#nepenthes .full .key-Alt label,
+#nepenthes .full .key-Meta label,
+#nepenthes .full .key-Space label,
+#nepenthes .full .key-← label,
+#nepenthes .full .key-↑ label,
+#nepenthes .full .key-↓ label,
+#nepenthes .full .key-→ label,
+#nepenthes .key-Enter label,
+#nepenthes .full .key-\\ label,
+#nepenthes .key-Backspace label,
+#nepenthes .key-123 label,
+#nepenthes .key-abc label {
+	background: mix(@theme_base_color, CurrentColor, 0.075);
+}
+
+#nepenthes .key-Shift label,
+#nepenthes .key-Backspace label,
+#nepenthes .key-Space label,
+#nepenthes .key-Enter label {
+	font-size: 0px;
+	background-position: center;
+	background-size: 32px;
+	background-repeat: no-repeat;
+}
+
+#nepenthes .key-Shift label {
+	background-image: -gtk-icontheme("keyboard-shift-symbolic");
+}
+
+#nepenthes .key-Backspace label {
+	background-image: -gtk-icontheme("edit-clear-symbolic");
+}
+#nepenthes .key-Space label {
+	background-image: -gtk-icontheme("keyboard-spacebar");
+}
+#nepenthes .key-Enter label {
+	background-image: -gtk-icontheme("keyboard-enter");
+}
+
+#nepenthes .key.toggled label,
+#nepenthes .key.pressed label {
+	background-color: mix(@theme_base_color, CurrentColor, 0.25);
+}
